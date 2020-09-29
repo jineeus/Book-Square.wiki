@@ -12,7 +12,7 @@
 
 **" Book-Square 와 함께 꾸준한 독서습관을 만들어보아요! :blush: "**<br/><br/>
 
-# :eyes: Team Rules
+# :gem: Team Rules
 
 1. 일주일에 최소 3번 이상 줌에서 만나 작동 테스트해보기
 2. 매일 아침 11시에 줌에서 만나 코드리뷰하기
