@@ -32,4 +32,4 @@
 
 <img src="https://user-images.githubusercontent.com/57890052/95671633-4dbaeb80-0bd4-11eb-956b-f0f3db590654.jpg" width="700px"></img>
 
-[토론방 UI 보기](https://github.com/Hyojin01/Book-Square/wiki/UI#%EB%A7%88%EC%9D%B4-%ED%8E%98%EC%9D%B4%EC%A7%80)
+[토론방 UI 보기](https://github.com/Hyojin01/Book-Square/wiki/UI#%ED%86%A0%EB%A1%A0%EB%B0%A9)
