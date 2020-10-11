@@ -24,7 +24,7 @@
 
 <img src="https://user-images.githubusercontent.com/57890052/95671637-4f84af00-0bd4-11eb-99f9-357fa40a585d.jpg" width="700px"></img>
 
-
+[독후감 작성 페이지 UI 보기](https://github.com/Hyojin01/Book-Square/wiki/UI/_edit#%EB%8F%85%ED%9B%84%EA%B0%90-%EC%9E%91%EC%84%B1-%ED%8E%98%EC%9D%B4%EC%A7%80)
 
 <img src="https://user-images.githubusercontent.com/57890052/95671635-4e538200-0bd4-11eb-920c-f345af0108f8.jpg" width="700px"></img>
 
